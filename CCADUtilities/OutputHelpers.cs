@@ -126,7 +126,7 @@ public class OutputHelpers
         //** each item needs to print here
         for (int i = 0; i < items.Count; i++)
         {
-            var actualDataString = $"* {items[i]}".PadRight(lineLength - 1, ' ');
+            var actualDataString = $"* {i+1}. {items[i]}".PadRight(lineLength - 1, ' ');
             sb.AppendLine($"{actualDataString}*");
             if (i < items.Count - 1)
             {
