@@ -1,0 +1,12 @@
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\bin\Debug\net8.0\MortgageCalculatorLogic.deps.json
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\bin\Debug\net8.0\MortgageCalculatorLogic.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\bin\Debug\net8.0\MortgageCalculatorLogic.pdb
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.AssemblyInfoInputs.cache
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.AssemblyInfo.cs
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.csproj.CoreCompileInputs.cache
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.sourcelink.json
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\refint\MortgageCalculatorLogic.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\MortgageCalculatorLogic.pdb
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\MortgageCalculatorLogic\obj\Debug\net8.0\ref\MortgageCalculatorLogic.dll

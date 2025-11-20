@@ -1,0 +1,12 @@
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\bin\Debug\net8.0\CCADUtilities.deps.json
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\bin\Debug\net8.0\CCADUtilities.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\bin\Debug\net8.0\CCADUtilities.pdb
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.AssemblyInfoInputs.cache
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.AssemblyInfo.cs
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.csproj.CoreCompileInputs.cache
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.sourcelink.json
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\refint\CCADUtilities.dll
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\CCADUtilities.pdb
+C:\code\mgs_github\MSSA_CCAD21_20251103\Week03\Week03Labs\mortgagecalculator\starterproject\MortgageLoanCalculator\CCADUtilities\obj\Debug\net8.0\ref\CCADUtilities.dll
