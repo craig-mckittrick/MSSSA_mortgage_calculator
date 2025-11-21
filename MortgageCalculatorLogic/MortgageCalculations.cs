@@ -29,13 +29,7 @@ public class MortgageCalculations
         
         // monthly payment
         double payment = principal*calc6;
-        System.Console.WriteLine($"Based on a principal of {principal:C2}, " +
-                                     $"interest rate of {interestRate:P3}, " +
-                                     $"payments per year {pmtPerYear}, " +
-                                     $"and term of {term} years, " +
-                                     $"the calculated principle and interest payment is {payment:C2}.");
         
         return payment;
-
     }
 }

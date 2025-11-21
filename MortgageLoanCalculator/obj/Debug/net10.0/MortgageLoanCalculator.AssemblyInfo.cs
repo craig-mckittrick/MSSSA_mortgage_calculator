@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MortgageLoanCalculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95167e82cb27d33375c9a1ee7bfec3f63d355120")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba9534da25db7e94cb22ed2f261a3d97568152d9")]
 [assembly: System.Reflection.AssemblyProductAttribute("MortgageLoanCalculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MortgageLoanCalculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

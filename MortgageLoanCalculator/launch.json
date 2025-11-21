@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Core Launch (MortgageLoanCalculator)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/MortgageLoanCalculator/bin/Debug/net10.0/MortgageLoanCalculator.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/MortgageLoanCalculator",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

@@ -9,5 +9,5 @@ public class MortgageVariables
     public double PmtPerYear { get; set; }
     public double Term { get; set; }
     public double DownPayment { get; set; }
-    public double FeeHOA { get; set; }
+    public double FeeHOAMonthly { get; set; }
 }
